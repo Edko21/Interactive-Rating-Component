@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color1: hsl(25, 97%, 53%);
+    --color2: hsl(0, 100%, 100%);
+    --color3: hsl(217, 12%, 63%);
+    --color4: hsl(213, 19%, 18%);
+    --color5: hsl(216, 12%, 8%);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-size: 15px;
+    font-family: "Overpass", sans-serif;
+}
+
+.background{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color5);
+}
+
+.main-container{
+    border-radius: 1.5rem;
+    background-color: var(--color4);
+    padding: 2rem;
+    text-align: left;
+    width: 340px;
+    color: var(--color2);
+}
+
+.main-container-thank-you-state{
+    border-radius: 1.5rem;
+    background-color: var(--color4);
+    padding: 2rem;
+    text-align: center;
+    width: 340px;
+    color: var(--color2);
+}
+
+h1{
+    color: var(--color2);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.paragraph{
+    color: var(--color3);
+    margin-bottom: 1.5rem;
+}
+
+.btn-rating{
+    border-radius: 50%;
+    border-style: none;
+    background-color: var(--color3);
+    color: var(--color2);
+    padding: 0.9rem 1.1rem;
+    margin: 0 0.4rem 0.4rem 0;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.submit{
+    margin-top: 1.5rem;
+    padding: 1rem 0;
+    display: block;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 2rem;
+    background-color: var(--color1);
+    color: var(--color2);
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+}
+
+.btn-rating:hover{
+    background-color: var(--color1);
+    color: var(--color5);
+}
+
+.submit:hover{
+    background-color: var(--color2);
+    color: var(--color5);
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    color: var(--color2);
+    margin-bottom: 1rem;
+}
+
+.attribution a {
+    color: var(--color4);
+}
+
+.hidden{
+    display: none;
+}
+
+.btn-rating.selected{
+    background-color: var(--color2);
+    color: var(--color5);
+}
+
+.selected-text{
+    margin: 1.5rem auto;
+    padding: 0.5rem 1.3rem;
+    border-radius: 999px;
+    background-color: var(--color4);
+    color: var(--color1);
+    font-size: 0.9rem;
+}
